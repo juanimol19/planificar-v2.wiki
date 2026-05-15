@@ -1,4 +1,4 @@
 Para el proyecto planificar se decidió usar
-## Frontend: Vue 3 
+## Para la presentación de la página se decidió usar el framework Vue 3 
 
-## Backend: Laravel 12
+## La base de datos está modelada con Laravel 12
