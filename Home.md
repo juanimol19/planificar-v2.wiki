@@ -126,15 +126,6 @@ Estas páginas contienen la información necesaria para comprender, instalar, ut
 
 ---
 
-## Repositorio
-
-El código fuente del proyecto se encuentra alojado en GitHub.
-
-**Repositorio:**
-Agregar aquí el enlace al repositorio de `Planificar-v2`.
-
----
-
 ## Estado del Proyecto
 
 **Estado:** En desarrollo.
