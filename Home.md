@@ -29,12 +29,12 @@ Los principales objetivos del proyecto son:
 
 ### Docente guía
 
-**Erick Gastón Ibáñez**
+**Hibrich Sergio**
 
 ### Integrantes
 
 * **Juana Molina**
-* *Agregar aquí los demás integrantes del equipo.*
+* **Jorge Nicolas Reiss**
 
 ---
 
